@@ -33,3 +33,12 @@ Below are the screenshots for the Card board app:
 ![](https://github.com/SaiTejasweeReddy/ASE_labAssignment6/blob/master/documentation/VRvideo_2.jpeg)
 
 These are two instances of the trailer video of "Beauty and the Beast"
+
+
+Below are the wireframes:
+
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment6/blob/master/documentation/wireframe_1.png)
+
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment6/blob/master/documentation/wireframe_2.png)
+
+![](https://github.com/SaiTejasweeReddy/ASE_labAssignment6/blob/master/documentation/wireframe_3.PNG)
